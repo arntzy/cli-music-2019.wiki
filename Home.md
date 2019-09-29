@@ -2,5 +2,5 @@
 
 Please put your assignment links here:
 
-### Week 1
+## Week 1
 * [aaron/personalblog](https://ambientisotopy.com)
